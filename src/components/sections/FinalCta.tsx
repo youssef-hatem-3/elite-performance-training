@@ -5,7 +5,7 @@ import { INSTAGRAM_DM_URL } from '@/constants/links'
 
 export function FinalCta() {
   return (
-    <section className="bg-primary px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+    <section id='StartNow' className="bg-primary px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
       <div className="mx-auto flex max-w-7xl flex-col items-center text-center">
         <h2 className="max-w-2xl text-4xl font-bold uppercase leading-tight tracking-tight text-primary-foreground sm:text-5xl lg:text-6xl">
           Commit To
