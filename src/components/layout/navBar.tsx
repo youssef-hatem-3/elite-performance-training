@@ -1,5 +1,8 @@
 import { Button } from '@/components/ui/button'
 import { INSTAGRAM_DM_URL } from '@/constants/links'
+import fullLogo from '@/assets/images/fullLogo.png'
+import miniLogo from '@/assets/images/miniLogo.png'
+import { Link } from "@tanstack/react-router";
 
 import {
   NavigationMenu,
@@ -43,12 +46,9 @@ export function Navbar() {
     <header className="border-b border-border bg-background">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
 
-        <a
-          href="/"
-          className="text-xl font-bold tracking-tight text-foreground"
-        >
-          Seif Abdelrehim
-        </a>
+      <a href="/" aria-label="Home" className="shrink-0">
+        <img src={miniLogo} alt="" className="block h-10 w-auto" />
+      </a>
 
         <NavigationMenu className="hidden md:flex">
           <NavigationMenuList className="gap-4 lg:gap-6">
